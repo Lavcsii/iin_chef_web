@@ -1,0 +1,48 @@
+.nav {
+  background-color: black;
+}
+
+.cards{
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.card{
+  display:flex;
+  gap:15px;
+  align-items:center;
+}
+
+.card img{
+  width:50%;
+  border-radius:6px;
+}
+
+.card .text{
+  width:50%;
+}
+
+.card.reverse{
+  flex-direction:row-reverse;
+  text-align:right;
+}
+
+@media (max-width:768px){
+  .card{
+    flex-direction:column;
+  }
+
+  .card img,
+  .card .text{
+    width:100%;
+  }
+
+  .card.reverse{
+    text-align:left;
+  }
+}
+
+h2 {
+  font-weight: bold;
+}
